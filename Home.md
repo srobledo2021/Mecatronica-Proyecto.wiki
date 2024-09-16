@@ -13,3 +13,12 @@ Conoce a los integrantes del grupo que están detrás de este proyecto:
 - [**🔧 Javier Lozano**](https://github.com/jlozanot2021)
 
 ## 📂 **Estructura del Repositorio**
+
+### **Ruedas**
+
+### **Chasis**
+
+### **Arma**
+1. Movimiento
+2. Cámara
+3. Cañón
