@@ -14,11 +14,11 @@ Conoce a los integrantes del grupo que están detrás de este proyecto:
 
 ## 📂 **Estructura del Repositorio**
 
-### **Ruedas**
+1. ### **Ruedas**
 
-### **Chasis**
+2. ### **Chasis**
 
-### **Arma**
-1. Movimiento
-2. Cámara
-3. Cañón
+3. ### **Arma**
+   3.1. #### Movimiento
+   3.2. #### Cámara
+   3.3. #### Cañón
