@@ -19,6 +19,6 @@ Conoce a los integrantes del grupo que están detrás de este proyecto:
 2. ### **Chasis**
 
 3. ### **Arma**
-   3.1. #### Movimiento
-   3.2. #### Cámara
-   3.3. #### Cañón
+   1. #### **Movimiento**
+   2. #### **Cámara**
+   3. #### **Cañón**
