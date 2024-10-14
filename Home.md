@@ -36,4 +36,4 @@ Conoce a los integrantes del grupo que están detrás de este proyecto:
    1. #### **Movimiento**
    2. #### **Disparo**
 
-
+7. ### **Fotos y vídeos**
