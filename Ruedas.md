@@ -1,3 +1,2 @@
-# Ruedas
 ## Diseño
 ## Implementación
