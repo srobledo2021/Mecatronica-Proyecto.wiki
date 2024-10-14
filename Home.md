@@ -14,7 +14,7 @@ Conoce a los integrantes del grupo que están detrás de este proyecto:
 
 ## 📂 **Estructura del Repositorio**
 
-1. ### **Explicación del proyecto**
+1. ### [**Explicación del proyecto**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Explicaci%C3%B3n-del-proyecto)
 
 2. ### **Estructura del robot**
    1. #### **Planos, vistas y vista Explosionada**
