@@ -1,1 +1,1 @@
-# Explicación del proyecto
+El proyecto
