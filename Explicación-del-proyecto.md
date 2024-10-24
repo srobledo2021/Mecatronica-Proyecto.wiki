@@ -11,5 +11,15 @@ Por último, se monta una torreta móvil que gira para centrar el objetivo recon
 Esta wiki contiene el montaje paso a paso del robot, así como los diseños y materiales empleados para piezas, el software implementado en la placa de Arduino y las distintas funcionalidades.
 
 -------------------------------------------------------------------------------------------------------------------------
-Para este proyecto se emplea como base el kit de  [Elegoo](https://www.elegoo.com/blogs/arduino-projects/elegoo-smart-robot-car-kit-v4-0-tutorial?srsltid=AfmBOoqqVAJegHqDGTlmYOZS-o3HpueyPXPFpbqMckP6IDIUXlQR1PZM) que cont
+
+# Materiales  y prerrequisitos
+Para este proyecto se emplea como base el kit de  [Elegoo](https://www.elegoo.com/blogs/arduino-projects/elegoo-smart-robot-car-kit-v4-0-tutorial?srsltid=AfmBOoqqVAJegHqDGTlmYOZS-o3HpueyPXPFpbqMckP6IDIUXlQR1PZM) debido a la simplicidad cuando se realiza el montaje.
+Este kit contiene una placa Arduino diseñada específicamente para conectar los 4 motores, servo, sensor de ultrasonidos y cámara ESP32 con cámara integrada.
+Se parte de este kit como base pero podría realizarse el montaje si combinamos todos los elementos y montamos el circuito nosotros mismos.
+ 
 Para este proyecto se necesita:
+
+- ELEGOO Smart Robot Car Kit V4.0 Que contiene:
+  - 4 Motores DC
+  - Servo motor
+  - 
