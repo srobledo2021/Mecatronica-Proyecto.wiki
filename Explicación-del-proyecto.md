@@ -13,7 +13,8 @@ Esta wiki contiene el montaje paso a paso del robot, así como los diseños y ma
 -------------------------------------------------------------------------------------------------------------------------
 
 # Materiales  y prerrequisitos
-Para este proyecto se emplea como base el kit de  [Elegoo](https://www.elegoo.com/blogs/arduino-projects/elegoo-smart-robot-car-kit-v4-0-tutorial?srsltid=AfmBOoqqVAJegHqDGTlmYOZS-o3HpueyPXPFpbqMckP6IDIUXlQR1PZM) debido a la simplicidad cuando se realiza el montaje.
+Para este proyecto se emplea como base el kit de  [Elegoo](https://www.elegoo.com/blogs/arduino-projects/elegoo-smart-robot-car-kit-v4-0-tutorial?srsltid=AfmBOoqqVAJegHqDGTlmYOZS-o3HpueyPXPFpbqMckP6IDIUXlQR1PZM) debido a la simplicidad cuando se realiza el montaje. Sin embargo, solo se utiliza la electrónica.
+
 Este kit contiene una placa Arduino diseñada específicamente para conectar los 4 motores, servo, sensor de ultrasonidos y ESP32 con cámara integrada.
 Se parte de este kit como base pero podría realizarse el montaje si combinamos todos los elementos y montamos el circuito nosotros mismos.
  
