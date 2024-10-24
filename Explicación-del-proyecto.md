@@ -29,6 +29,5 @@ Para este proyecto se necesita:
   - Ruedas
   - Chasis
 
-- Impresión de piezas con impresora 3D
-- [IDE de Arduino](https://www.arduino.cc/en/software)
-- 
+- Impresión de piezas con impresora 3D (PLA)
+- [IDE de Arduino](https://www.arduino.cc/en/software) como entorno para el código.
