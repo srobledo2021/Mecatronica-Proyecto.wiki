@@ -1,6 +1,6 @@
 # 🚀 Bienvenido al Proyecto de Mecatrónica del Grupo 5 🚀
 
-![imagen](https://github.com/user-attachments/assets/ce4c0ebd-8575-4947-a448-99bf8fd9525b)
+![Killer-Queen-30-10-2024](https://github.com/user-attachments/assets/22d5bf93-a94a-44a7-918b-1731467171e9)
 
 
 ## 🌟 **Equipo del Proyecto**
