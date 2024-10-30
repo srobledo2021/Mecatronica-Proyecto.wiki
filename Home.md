@@ -1,7 +1,8 @@
 # 🚀 Bienvenido al Proyecto de Mecatrónica del Grupo 5 🚀
 
-¡Hola! 👋
-Este repositorio alberga el **Proyecto de Mecatrónica** desarrollado por el **Grupo 5**.
+![imagen](https://github.com/user-attachments/assets/ce4c0ebd-8575-4947-a448-99bf8fd9525b)
+
+
 
 ## 🌟 **Equipo del Proyecto**
 
