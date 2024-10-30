@@ -3,7 +3,6 @@
 ![imagen](https://github.com/user-attachments/assets/ce4c0ebd-8575-4947-a448-99bf8fd9525b)
 
 
-
 ## 🌟 **Equipo del Proyecto**
 
 Conoce a los integrantes del grupo que están detrás de este proyecto:
