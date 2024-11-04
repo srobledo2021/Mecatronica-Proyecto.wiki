@@ -21,20 +21,11 @@ Conoce a los integrantes del grupo que están detrás de este proyecto:
    1. #### [**Planos, vistas y diseño**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Estructura-del-robot#planos-vistas-y-vista-explosionada)
 
 3. ### [**Ruedas**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Ruedas)
-   1. #### [**Diseño**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Ruedas#dise%C3%B1o)
-   2. #### [**Implementación**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Ruedas#implementaci%C3%B3n)
 
 4. ### [**Chasis**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Chasis)
-   1. #### [**Diseño**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Chasis#dise%C3%B1o)
-   2. #### [**Implementación**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Chasis#implementaci%C3%B3n)
 
 5. ### [**Arma y cámara**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Arma-y-c%C3%A1mara)
-   1. #### [**Montaje**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Arma-y-c%C3%A1mara#montaje)
-   2. #### [**Cámara Esp32**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Arma-y-c%C3%A1mara#c%C3%A1mara-esp32)
-   3. #### [**Cañón**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Arma-y-c%C3%A1mara#ca%C3%B1%C3%B3n)
 
 6. ### [**Funcionamiento del robot**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Funcionamiento-del-robot)
-   1. #### [**Movimiento**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Funcionamiento-del-robot#movimiento)
-   2. #### [**Disparo**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Funcionamiento-del-robot#disparo)
 
 7. ### [**Fotos y vídeos**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Fotos-y-v%C3%ADdeos)
