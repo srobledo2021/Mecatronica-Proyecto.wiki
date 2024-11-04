@@ -1,6 +1,6 @@
 # Introducción
 
-**KILLER QUEEN**, es un prototipo de un tanque móvil no holonómico y teleoperado, capaz de identificar objetivos y disparar.
+**KILLER QUEEN**, es un prototipo de un tanque móvil holonómico y teleoperado, capaz de identificar objetivos y disparar.
 
 El robot cuenta con unas ruedas de tipo oruga que le permiten desplazarse por terrenos con ciertas irregularidades y una mayor adherencia al suelo. 
 
