@@ -10,4 +10,3 @@ Para este proyecto se emplean este tipo de ruedas en vez de las convencionales d
 - Maniobrabilidad: Los robots con ruedas de oruga pueden girar prácticamente en su lugar, lo que significa que pueden hacer giros cerrados sin necesidad de moverse hacia adelante o hacia atrás. Esto es una ventaja para robots en espacios reducidos, donde un giro amplio sería un problema.
 
 ## Diseño
-## Implementación
