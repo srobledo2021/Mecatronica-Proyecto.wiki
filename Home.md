@@ -17,7 +17,7 @@ Conoce a los integrantes del grupo que están detrás de este proyecto:
 
 1. ### [**Explicación del proyecto**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Explicaci%C3%B3n-del-proyecto)
 
-2. ### [**Diseño del robot**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Estructura-del-robot#estructura-del-robot)
+2. ### [**Diseño del robot**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Dise%C3%B1o-del-robot)
 
 3. ### [**Ruedas**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Ruedas)
 
