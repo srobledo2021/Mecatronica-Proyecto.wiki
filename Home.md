@@ -30,3 +30,14 @@ Conoce a los integrantes del grupo que están detrás de este proyecto:
 7. ### [**Objetivos y problemas**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Objetivos-y-problemas-encontrados)
 
 8. ### [**Fotos y vídeos**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Fotos-y-v%C3%ADdeos)
+
+Shield: [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
+
+This work is licensed under a
+[Creative Commons Attribution-ShareAlike 4.0 International License][cc-by-sa].
+
+[![CC BY-SA 4.0][cc-by-sa-image]][cc-by-sa]
+
+[cc-by-sa]: http://creativecommons.org/licenses/by-sa/4.0/
+[cc-by-sa-image]: https://licensebuttons.net/l/by-sa/4.0/88x31.png
+[cc-by-sa-shield]: https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg
