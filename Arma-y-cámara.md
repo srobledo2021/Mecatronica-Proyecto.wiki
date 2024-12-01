@@ -1,5 +1,3 @@
-## Montaje
-## Cámara Esp32
-## Cañón
+Ahora vamos a centrarnos específicamente en la mitad superior del tanque. Toda esta parte se separa del resto del chasis por el servo. Digamos que, el servo, es el punto de conexión entre ambas partes.
 
-![imagen](https://github.com/user-attachments/assets/807e0138-44fc-454b-9ca4-e89a52f9580d)
+Esta parte la forman varias piezas,
