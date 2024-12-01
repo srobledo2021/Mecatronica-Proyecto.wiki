@@ -2,7 +2,7 @@
 
 ![Killer-Queen-30-10-2024](https://github.com/user-attachments/assets/22d5bf93-a94a-44a7-918b-1731467171e9)
 
-![imagen](https://github.com/user-attachments/assets/0a10fb31-8da1-4cd9-9486-2bd7c067f9db)
+![WhatsApp Image 2024-12-01 at 23 41 19](https://github.com/user-attachments/assets/9442e28b-9073-4daf-857a-d3a543cc3ec3)
 
 
 ## 🌟 **Equipo del Proyecto**
