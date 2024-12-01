@@ -17,15 +17,15 @@ Conoce a los integrantes del grupo que están detrás de este proyecto:
 
 1. ### [**Explicación del proyecto**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Explicaci%C3%B3n-del-proyecto)
 
-2. ### [**Diseño del robot**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Dise%C3%B1o-del-robot)
+2. ### [**Funcionamiento del robot**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Funcionamiento-del-robot)
 
-3. ### [**Ruedas**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Ruedas)
+3. ### [**Diseño del robot**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Dise%C3%B1o-del-robot)
 
-4. ### [**Chasis**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Chasis)
+4. ### [**Ruedas**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Ruedas)
 
-5. ### [**Arma y cámara**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Arma-y-c%C3%A1mara)
+5. ### [**Chasis**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Chasis)
 
-6. ### [**Funcionamiento del robot**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Funcionamiento-del-robot)
+6. ### [**Arma y cámara**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Arma-y-c%C3%A1mara)
 
 7. ### [**Objetivos y problemas**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Objetivos-y-problemas-encontrados)
 
