@@ -38,7 +38,7 @@ Hardware:
 
 Software:
 - [IDE de Arduino](https://www.arduino.cc/en/software) como entorno para el código.
-- Recomendable el conocimiento básico acerca de OpenCV, MQTT y programación en el IDE de Arduino y python. También se requiere conocimiento para la impresión de piezas 3D. (Archivos de impresión en formato .stl).
+- Recomendable el conocimiento básico acerca de [OpenCV](https://opencv.org/), [MQTT](https://mqtt.org/), [YOLO](https://pjreddie.com/darknet/yolo/) y programación en el IDE de Arduino y [python](https://www.python.org/). También se requiere conocimiento para la impresión de piezas 3D. (Archivos de impresión en formato .stl).
 
 --------------------------------------------------------
 
