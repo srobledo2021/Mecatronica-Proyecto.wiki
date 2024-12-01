@@ -31,6 +31,7 @@ Conoce a los integrantes del grupo que están detrás de este proyecto:
 
 8. ### [**Fotos y vídeos**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Fotos-y-v%C3%ADdeos)
 
+
 Shield: [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
 
 This work is licensed under a
