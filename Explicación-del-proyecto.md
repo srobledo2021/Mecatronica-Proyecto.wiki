@@ -31,6 +31,7 @@ Hardware:
   - Chasis
   - Herramientas
   - Diversos tornillos  
+  - Mando a distancia ( se puede utilizar otro que sea mucho mejor, en nuestro caso uno de la [Nintendo Switch](https://store.nintendo.es/es/mando-pro-de-nintendo-switch-000000000002510466?srsltid=AfmBOoqe9GajvXimeX6iM420YxgbtJLeaDt5TCmxSkcq-3N8ZjKIrzPl)).
 
 - Aproximadamente 750g de PLA para la impresión 3D.
 - Acceso a impresora 3D.
