@@ -1,6 +1,6 @@
-Se encuentran **dos** principales funcionalidades en este tanque inteligente:
+Se encuentran **dos** principales funcionalidades distintas en este tanque inteligente:
 
-## 1. Seguimiento de Persona con Cámara
+# 1. Seguimiento de Persona con Cámara
 La primera funcionalidad permite que la cámara, montada sobre un servo en el coche, detecte y siga a una persona. Esto se logra mediante:
 
 - **Detección de personas** utilizando un modelo de inteligencia artificial en el ESP32 que analiza imágenes en tiempo real llamado YOLO.
@@ -9,7 +9,7 @@ La primera funcionalidad permite que la cámara, montada sobre un servo en el co
 
 ---
 
-## 2. Teleoperación con Control Remoto
+# 2. Teleoperación con Control Remoto
 La segunda funcionalidad permite controlar el movimiento del tanque inteligente a través de un mando a distancia. Esto incluye:
 
 - **Control manual de dirección**: Mover el coche hacia adelante, atrás, izquierda y derecha mediante comandos enviados desde un mando.
@@ -21,23 +21,66 @@ La segunda funcionalidad permite controlar el movimiento del tanque inteligente 
 
 ---
 
-## Cómo Usar
+# Como conseguir cada funcionalidad paso a paso
 
-### Seguimiento de Persona
-1. Enciende el coche inteligente.
-2. La cámara comenzará a detectar personas y ajustará su orientación automáticamente.
-3. Asegúrate de que la persona esté visible para la cámara.
+## Seguimiento de Persona
 
-### Teleoperación
-1. Conecta el mando al coche inteligente.
-2. Usa los botones del mando para controlar la dirección y velocidad del coche.
-3. Cambia entre los modos de teleoperación y seguimiento según sea necesario.
+Antes de empezar es necesario tener instalado OpenCV y bien configurada la cámara ESP32 en el IDE de Arduino. Para ello es necesario seguir los siguientes pasos:
 
----
+[Pasos de instalación previa](https://github.com/srobledo2021/ESP32-CAM-Arduino-and-OpenCV)
 
-## Futuras Mejoras
-- **Integración de modos automáticos y manuales**: Cambiar dinámicamente entre seguimiento y teleoperación.
-- **Mayor rango de detección**: Optimizar la cámara para trabajar en entornos más amplios.
-- **Reconocimiento de múltiples objetivos**: Implementar detección de más de una persona.
+Una vez instalado, continuar con los siguientes pasos:
+
+1. Ejecutar el código CameraWebServer (se encuentra en este repositorio) en la ESP32. Seleccionar el puerto correspondiente y de nombre de board: ESP32 Wrover Module. Para ello es necesario conectar la ESP con un cable de extremos USB-C y USB.
+
+ ![image](https://github.com/user-attachments/assets/5e94e671-bdf9-4bf7-b675-d10db8bbffc6)
+
+2. Usar la URL mostrada en el Serial Monitor del IDE de Ardino:
+
+   
+![image](https://github.com/user-attachments/assets/e6685c67-f598-4a95-ac1a-88d859cc66a3)
+
+Si no aparece el Serial Monitor, pulsar arriba a la derecha en:
+
+![image](https://github.com/user-attachments/assets/800afe1d-e2fa-4167-8d30-d2836ad35abb)
+
+3. El código tarda en subirse. Una vez subido, abrir la página web de la url dada y hacer click en 'start stream':
+
+   ![image](https://github.com/user-attachments/assets/98801405-aaad-4e0c-a981-b76d0d67deab)
+
+    Después hacer click en 'VFlip' una o dos veces hasta que la cámara se muestre rotada ( en nuestro caso sí tenemos que rotar la imagen debido a la manera de acoplar la cámara en el hardware):
+
+    ![image](https://github.com/user-attachments/assets/4b130d5f-2268-4456-9cc6-076b03d03e7b)
+
+   Por último, hay que elegir la resolución de imagen, un formato mayor hará que la torreta apunte con mayor precisión más adelante al emplear openCV, sin embargo también requiere un coste computacional mayor y  puede tener cierto 'delay' cuando se retransmita el vídeo.
+
+    ![image](https://github.com/user-attachments/assets/08c64311-5a20-4c41-9140-ed846df05d34)   
+
+Una vez se complete este paso:
+
+4. Ejecutar el código 'yoloElegoo.py' como módulo, de la siguiente manera en el terminal:
+
+  ```
+  python -m yoloElegoo
+  ```
+  Este código empezará a utilizar su propia red neuronal de YOLO para detectar personas y mandará por MQTT la información al topic que se muestra en el propio código.
+  El código lo hará con todo lo que se muestre en pantalla, por lo que nos tenemos que ir a la página web anterior, cerrar el menú pulsando en las tres barras superiores izquierdas y preparar la página para que cuando más adelante lancemos el código como tal, entremos en esta página web y pulsemos f11 para que el video se muestre a pantalla completa (lo ampliamos y centramos lo que sea necesario) y openCV realice su trabajo sobre toda la pantalla. Si se tienen dos monitores, se puede observar en uno el video entero y en la otra se puede seguir manipulando las interfaces y el código. 
+  Es importante tener en cuenta que todo lo que se muestre en la pantalla, será lo que use opencv para el procesado de imagen, por eso se comenta todo este procedimiento.
+
+  5. Ejecutar en el arduino de Elegoo el código de 'arduino_code.ino', para ello cambiamos la palanca de la placa de 'camera' a 'upload'. Esta palanca se encuentra al lado de la entrada de corriente a la placa ( la que conecta el arduino de Elegoo con el ordenador por USB).
+
+
+6. Se ejecuta el código de arduino y una vez se haya subido correctamente, se vuelve a cambiar la palanca a 'camera'. De esta manera pueden comunicarse la ESP32 y el arduino usando la comunicación 'Serial'.
+
+7. Ahora es momento (como se comentaba anteriormente) de dejar el video que se publica en la url, en pantalla completa.
+
+8. Ante cualquier problema dela imagen retransmitida por la cámara, se debe pulsar el botón de reset de la propia cámara ESP32. En caso de encontrar problemas con el resto de la funcionalidad, se debe de pulsar el botón de reset de la propia placa de Elegoo.
+
+## Teleoperación
+1. 
+2.
+3. 
+
+
 
 ---
