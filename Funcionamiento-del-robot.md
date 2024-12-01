@@ -13,7 +13,6 @@ La primera funcionalidad permite que la cámara, montada sobre un servo en el co
 La segunda funcionalidad permite controlar el movimiento del tanque inteligente a través de un mando a distancia. Esto incluye:
 
 - **Control manual de dirección**: Mover el coche hacia adelante, atrás, izquierda y derecha mediante comandos enviados desde un mando.
-- **Gestión precisa de velocidad**: Ajustar la velocidad del coche para un control más fino.
 - **Respuesta en tiempo real**: Los comandos enviados se procesan rápidamente para garantizar una experiencia de control fluida.
 - **Interfaz amigable**: El mando ofrece una interfaz sencilla para facilitar la operación del coche.
 
