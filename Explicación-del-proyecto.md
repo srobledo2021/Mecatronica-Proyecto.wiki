@@ -26,16 +26,16 @@ Hardware:
   - 4 Motores DC
   - Servo motor
   - Sensor de ultrasonidos
-  - Tornillos y destordnilladores para montaje de piezas
   - Batería
   - Ruedas
   - Chasis
   - Herramientas
-  - Tornillos  
+  - Diversos tornillos  
 
 - Aproximadamente 750g de PLA para la impresión 3D.
+- Acceso a impresora 3D.
 - Pegamento
 
 Software:
 - [IDE de Arduino](https://www.arduino.cc/en/software) como entorno para el código.
-- Recomendable el conocimiento básico acerca de OpenCV, MQTT y programación en el IDE de Arduino y python.
+- Recomendable el conocimiento básico acerca de OpenCV, MQTT y programación en el IDE de Arduino y python. También se requiere conocimiento para la impresión de piezas 3D. (Archivos de impresión en formato .stl).
