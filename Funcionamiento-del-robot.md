@@ -1,17 +1,16 @@
-Se pueden encontrar **dos** principales funcionalidades para este tanque inteligente:
+Se encuentran **dos** principales funcionalidades en este tanque inteligente:
 
 ## 1. Seguimiento de Persona con Cámara
 La primera funcionalidad permite que la cámara, montada sobre un servo en el coche, detecte y siga a una persona. Esto se logra mediante:
 
-- **Detección de personas** utilizando un modelo de inteligencia artificial en el ESP32 que analiza imágenes en tiempo real.
+- **Detección de personas** utilizando un modelo de inteligencia artificial en el ESP32 que analiza imágenes en tiempo real llamado YOLO.
 - **Movimiento automático de la cámara**: Los servos controlan la orientación de la cámara para que la persona permanezca centrada en la imagen.
 - **Filtro de confianza**: La cámara solo se moverá si la detección tiene una confianza mayor al 80%.
-- **Ajustes suaves**: El movimiento de los servos es gradual para asegurar una experiencia fluida y precisa.
 
 ---
 
 ## 2. Teleoperación con Control Remoto
-La segunda funcionalidad permite controlar el movimiento del coche inteligente a través de un mando a distancia. Esto incluye:
+La segunda funcionalidad permite controlar el movimiento del tanque inteligente a través de un mando a distancia. Esto incluye:
 
 - **Control manual de dirección**: Mover el coche hacia adelante, atrás, izquierda y derecha mediante comandos enviados desde un mando.
 - **Gestión precisa de velocidad**: Ajustar la velocidad del coche para un control más fino.
