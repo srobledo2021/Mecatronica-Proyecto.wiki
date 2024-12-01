@@ -39,3 +39,7 @@ Hardware:
 Software:
 - [IDE de Arduino](https://www.arduino.cc/en/software) como entorno para el código.
 - Recomendable el conocimiento básico acerca de OpenCV, MQTT y programación en el IDE de Arduino y python. También se requiere conocimiento para la impresión de piezas 3D. (Archivos de impresión en formato .stl).
+
+--------------------------------------------------------
+
+Si deseas realizar este proyecto, es necesario visitar el apartado de [problemas encontrados](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Objetivos-y-problemas-encontrados) para conocer de antemano qué ciertos cambios se tendrían que realizar o que errores se presentan. En próximas versiones, se corregirán los errores presentados en esta fase beta del proyecto.
