@@ -42,6 +42,20 @@ Se emplea como sujeción de la cámara, el hueco resultante entre las torretas y
 
 Problema:
 
-[Datasheet del servo](http://www.ee.ic.ac.uk/pcheung/teaching/DE1_EE/stores/sg90_datasheet.pdf)
+Debido a la orientación del servo, tal como vemos en las especificaciones del [datasheet del servo (http://www.ee.ic.ac.uk/pcheung/teaching/DE1_EE/stores/sg90_datasheet.pdf) . El servo SG90 está diseñado para seguir señales de PWM (modulación por ancho de pulso), donde el rango de pulsos es de 1 ms a 2 ms. Esto corresponde al movimiento de 0 a 180 grados. 
+
+- 1 ms (~1.0 ms): Mueve el brazo del servo a la posición más a la izquierda (aproximadamente -90° en el rango del servo).
+- 1.5 ms: Coloca el brazo del servo en el centro, que se denomina posición "0°" o posición media.
+- 2 ms (~2.0 ms): Mueve el brazo del servo a la posición más a la derecha (aproximadamente +90°).
+
+Tal y como se ha implementado el diseño de la pieza a la que se une nuestro servo, en el momento de seguir personas, solo opera en su lado derecho, es decir, solo puede girar desde el apuntado hacia delante, hasta el apuntado atrás del todo. Sin embargo solo se realizan los giros por el lado derecho.
+
+
+![image](https://github.com/user-attachments/assets/3735bfa3-2d57-4806-8544-09b45547850f)
+
 
 Solución:
+
+Este problema puede tener diversas soluciones, las cuales todas llegan al mismo resultado: orientar el servo para que cuando apunte recto, este sea el punto medio y desde ahí, 90º a cada lado. 
+
+La solución más óptima consistiría en girar la pieza sobre la que se atornilla el servo, para ello habría que rediseñar esta pieza y situar los huecos de tornillos en los lugares necesarios, una vez sea rotada 90º.
