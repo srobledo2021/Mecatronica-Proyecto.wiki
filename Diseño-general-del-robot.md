@@ -2,7 +2,8 @@
 
 # Planos y diseño
 
-## Piezas Necesarias
+# Piezas Necesarias
+
 Las piezas necesarias se encuentran en la carpeta [tank_stl](https://github.com/srobledo2021/Mecatronica-Proyecto/tree/main/tank_stl). Asegúrate de descargar todos los archivos listados a continuación:
 
 ### Lista de Piezas:
