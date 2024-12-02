@@ -51,3 +51,10 @@ El diseño se iba a hacer partiendo del siguiente esqueleto y nuestro trabajo un
 
 ![Captura desde 2024-12-02 11-56-45](https://github.com/user-attachments/assets/18f7021c-7365-4513-8706-128ca1b4a8f8)
 
+Lo primero que habia que hacer era el recubrimiento de los laterales. Para ello, creamos un sketch teniendo de referencia las medidas del esqueleto. 
+
+![imagen](https://github.com/user-attachments/assets/d15bfd3a-0a2f-4d1a-9c33-1be017d2fdd3)
+
+Una vez creado este sketch, solo habia que darle grosor. Decidimos darle grosor a todo de 3 mm ya que queriamos que fuese resistente, pero no demasiado pesado y que usase mucho filamento.
+
+
