@@ -30,3 +30,10 @@ Las piezas necesarias se encuentran en la carpeta [tank_stl](https://github.com/
 # Montaje paso a paso
 
 # Planos y diseño
+
+Todo el diseño del robot se ha realizado en la plataforma de FreeCad.
+
+Para empezar, nos inspiramos en una mezcla de diferentes tanques reales y bocetos ya que buscamos algo realista pero que no fuese excesivamente complejo ya que los reales poseen muchisimos detalles que podian hacer que nuestro trabajo se complicase. 
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRSNq7ZiGQAVwOj98IlsaGanaIwZhD9CdBCw&s)
+![imagen](https://github.com/user-attachments/assets/92d6b9b8-428d-40f7-984e-83b21792b252)
