@@ -7,6 +7,8 @@ La primera funcionalidad permite que la cámara, montada sobre un servo en el co
 - **Movimiento automático de la cámara**: Los servos controlan la orientación de la cámara para que la persona permanezca centrada en la imagen.
 - **Filtro de confianza**: La cámara solo se moverá si la detección tiene una confianza mayor al 80%.
 
+
+
 ---
 
 # 2. Teleoperación con Control Remoto
@@ -15,6 +17,9 @@ La segunda funcionalidad permite controlar el movimiento del tanque inteligente 
 - **Control manual de dirección**: Mover el coche hacia adelante, atrás, izquierda y derecha mediante comandos enviados desde un mando.
 - **Respuesta en tiempo real**: Los comandos enviados se procesan rápidamente para garantizar una experiencia de control fluida.
 - **Interfaz amigable**: El mando ofrece una interfaz sencilla para facilitar la operación del coche.
+
+
+https://github.com/user-attachments/assets/d4325307-69b6-4bc3-ba7d-87d17a10cb0e
 
 
 
