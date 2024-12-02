@@ -84,9 +84,36 @@ Una vez se complete este paso:
 
 ## Teleoperación
 
-1. 
-2.
-3. 
+1. Ejecutar el código "ControllerEsp.ino" (se encuentra en este repositorio) en la ESP32. Seleccionar el puerto correspondiente y de nombre de board: ESP32 Wrover Module. Para ello es necesario conectar la ESP con un cable de extremos USB-C y USB.
+
+![image](https://github.com/user-attachments/assets/31d6882c-1f09-4601-a870-aebd33dba033)
+
+
+2. Ejecutar el código "Controller.ino" (se encuentra en este repositorio) en el Arduino. Seleccionar el puerto correspondiente y de nombre de board: Arduino Uno. Para ello es necesario conectar el Arduino con un cable de extremos USB-B 2.0 y USB.
+
+![image](https://github.com/user-attachments/assets/c3fca8d9-e93c-426d-84dd-8aa6727618df)
+
+3. Instalar la librería de control bluetooth [bluepad32](https://bluepad32.readthedocs.io/en/latest/). Para ello, podemos hacerlo tanto desde el propio Arduino IDE o podemos descargarlo de fuentes si fuera necesario. En cualquiera de los dos casos basta con seguir los pasoso de instalación de los creadores de [bluepad32](https://github.com/ricardoquesada/bluepad32). Es importante también en el apartado de Preferences->Additional boards manager URLs añadir los siguientes json
+
+```
+https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+https://raw.githubusercontent.com/ricardoquesada/esp32-arduino-lib-builder/master/bluepad32_files/package_esp32_bluepad32_index.json
+```
+
+![image](https://github.com/user-attachments/assets/9cfa326c-8266-4307-abe0-7ae031e0cd75)
+
+
+4. Por ultimo, una vez ejecutado el código tanto en la ESP32 como en en Arduino bastaría con pulsar el botón de reset de la ESP32 para que este empiece a buscar nuestro mando bluetooth.
+
+5. Cuando la ESP32 ya esta funcionando, tenemos que poner nuestro mando bluetooth en modo emparejamiento y cuando ambos se encuentren todo debería funcionar correctamente.
+
+6. Para comandar velocidades a el coche puede ser un poco lioso dependiendo de el mando que estemos usando ya que la cantidad de soporte de mando es bastante amplio. Pero al menos con los que nosotros hemos probado, Nintendo Switch Pro Controller y Dualshock 4, las velocidades se mandan a través de la cruceta.
+
+![image](https://github.com/user-attachments/assets/f4363c61-a5c4-438c-a9ed-581d2b07a3fd)
+
+
+![image](https://github.com/user-attachments/assets/4c6513ee-ff64-4ec2-bea1-8662f2ed65a3)
+
 
 
 
