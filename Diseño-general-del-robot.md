@@ -6,16 +6,15 @@
 Las piezas necesarias se encuentran en la carpeta [tank_stl](https://github.com/srobledo2021/Mecatronica-Proyecto/tree/main/tank_stl). Asegúrate de descargar todos los archivos listados a continuación:
 
 ### Lista de Piezas:
+
 1. **Decoración:**
    - 🛠️ `X1 skull_ornament.stl`
+   - 🔫 `X1 lateral_right_gun.stl`
+   - 🔫 `X1 lateral_left_gun.stl`
 
 2. **Soportes y Estructura:**
    - 🔋 `X1 charger_case.stl`
-   - 🔫 `X1 lateral_right_gun.stl`
-   - 🔫 `X1 lateral_left_gun.stl`
    - 🪖 `X1 machine_gun.stl`
-
-3. **Soportes de Movimiento:**
    - 🧭 `X1 servo_base.stl`
    - 🚗 `X1 chasis_cover.stl`
 
