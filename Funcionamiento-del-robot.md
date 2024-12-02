@@ -21,7 +21,7 @@ La segunda funcionalidad permite controlar el movimiento del tanque inteligente 
 - **Interfaz amigable**: El mando ofrece una interfaz sencilla para facilitar la operación del coche ya que basta con encender el mando, encender el coche  y vincular ambos vía bluetooth.
 
 
-https://github.com/user-attachments/assets/adf58707-e8a5-404a-ba42-be65fbaecd97
+https://github.com/user-attachments/assets/e8d81abc-9077-4e94-8f1a-bb88009ae89c
 
 
 ---
