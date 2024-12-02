@@ -1,6 +1,3 @@
-# Montaje paso a paso
-
-# Planos y diseño
 
 # Piezas Necesarias
 
@@ -29,3 +26,7 @@ Las piezas necesarias se encuentran en la carpeta [tank_stl](https://github.com/
    - 📏 `X1 center_surface.stl`
 
 ---
+
+# Montaje paso a paso
+
+# Planos y diseño
