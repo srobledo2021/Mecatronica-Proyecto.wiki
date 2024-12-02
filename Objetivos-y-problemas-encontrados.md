@@ -18,13 +18,22 @@ La idea inicial del diseño consistía en que el cable de la ESP32 se introdujer
 
 Solución:
 
-Se pueden realizar diversos cambios en el diseño, el más evidente sería rediseñar la pieza y agrandar este hueco. Sin embargo, si se quiere que la torreta pueda girar sin problemas, los cables tendían que salir del centro del chasis, muy cerca del servo para permitir un mayor recorrido de giro.
+Se pueden realizar diversos cambios en el diseño, el más evidente sería rediseñar la pieza y agrandar este hueco. Sin embargo, si se quiere que la torreta pueda girar sin problemas, los cables tendían que salir del centro del chasis, muy cerca del servo para permitir un mayor recorrido de giro. Por lo que se tendría que rediseñar la pieza y crear un agujero nuevo.
 
 ### Sujeción de la ESP32 a la torreta
 
 Problema:
 
+Debido a un fallo de la impresión 3D, la medición de los agujeros a los que se atornilla la ESP32, no coincidía con la del soporte de la propia cámara. Es por esto por lo que no se encontraba forma de usar ningún tipo de tornillo ya que, a pesar de atornillarse al soporte de la cámara, no podían sujetarse a la torreta debido a que los agujeros de la torreta eran demasiado grandes en comparación.
+
 Solución:
+
+Se emplea como sujeción de la cámara, el hueco resultante entre las torretas y la parte trasera de la torreta, además del uso de dos piezas 'pin.stl' que actúan como una especie de tornillos. Evidentemente, esto es una solución *improvisada*, la solución óptima consiste en el rediseño de la pieza para que esta parte trasera de la torreta sea algo más fina y los tornillos puedan entrar mejor, además del correcto tratamiento de la pieza para la impresión 3D, de esta manera esos orificios medirán lo mismo que los del soporte de la cámara.
+
+![image](https://github.com/user-attachments/assets/ed1b72eb-7755-4d79-8e10-01dad2c6a588)
+
+
+
 
 
 ### Rotación de Servo
