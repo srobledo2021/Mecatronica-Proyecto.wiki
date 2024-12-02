@@ -26,7 +26,7 @@ La segunda funcionalidad permite controlar el movimiento del tanque inteligente 
 
 ![imagen](https://github.com/user-attachments/assets/988dab63-d5cc-4c38-8632-5534bd26fb00)
 
-(Foto realizada con [Inkscape](https://inkscape.app/es/)
+(Foto realizada con [Inkscape](https://inkscape.app/es/) )
 
 Antes de empezar es necesario tener instalado OpenCV y bien configurada la cámara ESP32 en el IDE de Arduino. Para ello es necesario seguir los siguientes pasos:
 
