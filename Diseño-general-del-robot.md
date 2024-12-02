@@ -40,3 +40,13 @@ Para empezar, nos inspiramos en una mezcla de diferentes tanques reales y boceto
   <img src="https://github.com/user-attachments/assets/92d6b9b8-428d-40f7-984e-83b21792b252" alt="" width="370">
 </p>
 
+
+### Version 1
+
+La primera version consistia en dibujar el boceto a papel y comenzar a diseñar.
+
+* Boceto: 
+
+El diseño se iba a hacer partiendo del siguiente esqueleto y nuestro trabajo unicamente consistiria en diseñar la armadura exterior para que recubriese esta estructura ademas de cuardar la bateria y los demas componentes hardware.
+
+
