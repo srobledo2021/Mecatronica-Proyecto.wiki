@@ -2,6 +2,8 @@ Todos estos problemas, se exponen junto con la solución encontrada para cada un
 
 ## Problemas de diseño
 
+---
+
 ### Longitud del cable de la ESP32
 
 Problema:
@@ -20,6 +22,8 @@ Solución:
 
 Se pueden realizar diversos cambios en el diseño, el más evidente sería rediseñar la pieza y agrandar este hueco. Sin embargo, si se quiere que la torreta pueda girar sin problemas, los cables tendían que salir del centro del chasis, muy cerca del servo para permitir un mayor recorrido de giro. Por lo que se tendría que rediseñar la pieza y crear un agujero nuevo.
 
+---
+
 ### Sujeción de la ESP32 a la torreta
 
 Problema:
@@ -32,9 +36,7 @@ Se emplea como sujeción de la cámara, el hueco resultante entre las torretas y
 
 ![image](https://github.com/user-attachments/assets/ed1b72eb-7755-4d79-8e10-01dad2c6a588)
 
-
-
-
+---
 
 ### Rotación de Servo
 
