@@ -108,6 +108,9 @@ https://raw.githubusercontent.com/ricardoquesada/esp32-arduino-lib-builder/maste
 
 4. Por ultimo, una vez ejecutado el código tanto en la ESP32 como en en Arduino bastaría con pulsar el botón de reset de la ESP32 para que este empiece a buscar nuestro mando bluetooth.
 
+![image](https://github.com/user-attachments/assets/2a027135-de87-45fa-bf6b-af52446c565e)
+
+
 5. Cuando la ESP32 ya esta funcionando, tenemos que poner nuestro mando bluetooth en modo emparejamiento y cuando ambos se encuentren todo debería funcionar correctamente.
 
 6. Para comandar velocidades a el coche puede ser un poco lioso dependiendo de el mando que estemos usando ya que la cantidad de soporte de mando es bastante amplio. Pero al menos con los que nosotros hemos probado, Nintendo Switch Pro Controller y Dualshock 4, las velocidades se mandan a través de la cruceta.
