@@ -25,10 +25,10 @@ Hardware:
 - ELEGOO Smart Robot Car Kit V4.0 Que contiene:
   - 4 Motores DC
   - Servo motor
-  - Sensor de ultrasonidos
+  - Sensor de ultrasonidos (no necesarios para este proyecto)
   - Batería
   - Ruedas
-  - Chasis
+  - Chasis (no necesarios para este proyecto)
   - Herramientas
   - Diversos tornillos  
   - Mando a distancia ( se puede utilizar otro que sea mucho mejor, en nuestro caso uno de la [Nintendo Switch](https://store.nintendo.es/es/mando-pro-de-nintendo-switch-000000000002510466?srsltid=AfmBOoqe9GajvXimeX6iM420YxgbtJLeaDt5TCmxSkcq-3N8ZjKIrzPl)).
