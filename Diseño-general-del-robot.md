@@ -21,7 +21,7 @@ Las piezas necesarias se encuentran en la carpeta [tank_stl](https://github.com/
    - ⚙️ `X2 wheel_frame.stl`
    - ⚙️ `X6 wheel.stl`
    - ⚙️ `X64 wheel_part.stl`
-
+   - ⚙️ `X64 pin.stl`
 5. **Chasis Principal:**
    - 🏗️ `X1 main_chasis.stl`
    - 📏 `X1 center_surface.stl`
