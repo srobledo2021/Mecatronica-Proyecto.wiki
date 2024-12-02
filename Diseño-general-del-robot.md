@@ -47,7 +47,7 @@ La primera version consistia en dibujar el boceto a papel y comenzar a diseñar.
 
 * Boceto: 
 
-El diseño se iba a hacer partiendo del siguiente esqueleto diseñado por el usuario de [Thingiverse](https://www.thingiverse.com/) 
+El diseño se iba a hacer partiendo del siguiente esqueleto diseñado por el usuario de la plataforma [Thingiverse](https://www.thingiverse.com/) llamado
 [timmiclark](https://www.thingiverse.com/timmiclark)](https://www.thingiverse.com/timmiclark/designs) y nuestro trabajo unicamente consistiria en diseñar la armadura exterior para que recubriese esta estructura ademas de guardar la bateria y los demas componentes hardware.
 
 ![Captura desde 2024-12-02 11-56-45](https://github.com/user-attachments/assets/18f7021c-7365-4513-8706-128ca1b4a8f8)
