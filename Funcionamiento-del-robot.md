@@ -14,13 +14,11 @@ https://github.com/user-attachments/assets/d4325307-69b6-4bc3-ba7d-87d17a10cb0e
 ---
 
 # 2. Teleoperación con Control Remoto
-La segunda funcionalidad permite controlar el movimiento del tanque inteligente a través de un mando a distancia. Esto incluye:
+La segunda funcionalidad permite controlar el movimiento del tanque inteligente a través de un mando a distancia vía bluetooth. Esto incluye:
 
 - **Control manual de dirección**: Mover el coche hacia adelante, atrás, izquierda y derecha mediante comandos enviados desde un mando.
-- **Respuesta en tiempo real**: Los comandos enviados se procesan rápidamente para garantizar una experiencia de control fluida.
-- **Interfaz amigable**: El mando ofrece una interfaz sencilla para facilitar la operación del coche.
-
-
+- **Respuesta en tiempo real**: Los comandos enviados se procesan rápidamente para garantizar una experiencia de control fluida teniendo en cuanta las limitaciones de latencia de la ESP32.
+- **Interfaz amigable**: El mando ofrece una interfaz sencilla para facilitar la operación del coche ya que basta con encender el mando, encender el coche  y vincular ambos vía bluetooth.
 
 
 ---
@@ -85,6 +83,7 @@ Una vez se complete este paso:
 8. Ante cualquier problema dela imagen retransmitida por la cámara, se debe pulsar el botón de reset de la propia cámara ESP32. En caso de encontrar problemas con el resto de la funcionalidad, se debe de pulsar el botón de reset de la propia placa de Elegoo.
 
 ## Teleoperación
+
 1. 
 2.
 3. 
