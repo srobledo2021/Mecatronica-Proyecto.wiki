@@ -42,7 +42,7 @@ Se emplea como sujeción de la cámara, el hueco resultante entre las torretas y
 
 Problema:
 
-Debido a la orientación del servo, tal como vemos en las especificaciones del [datasheet del servo (http://www.ee.ic.ac.uk/pcheung/teaching/DE1_EE/stores/sg90_datasheet.pdf)
+Debido a la orientación del servo, tal como vemos en las especificaciones del [datasheet del servo](http://www.ee.ic.ac.uk/pcheung/teaching/DE1_EE/stores/sg90_datasheet.pdf)
 
  El servo SG90 está diseñado para seguir señales de PWM (modulación por ancho de pulso), donde el rango de pulsos es de 1 ms a 2 ms. Esto corresponde al movimiento de 0 a 180 grados. 
 
