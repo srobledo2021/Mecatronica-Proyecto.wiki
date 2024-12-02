@@ -24,6 +24,9 @@ La segunda funcionalidad permite controlar el movimiento del tanque inteligente 
 
 ## Seguimiento de Persona
 
+![imagen](https://github.com/user-attachments/assets/988dab63-d5cc-4c38-8632-5534bd26fb00)
+
+
 Antes de empezar es necesario tener instalado OpenCV y bien configurada la cámara ESP32 en el IDE de Arduino. Para ello es necesario seguir los siguientes pasos:
 
 [Pasos de instalación previa](https://github.com/srobledo2021/ESP32-CAM-Arduino-and-OpenCV)
