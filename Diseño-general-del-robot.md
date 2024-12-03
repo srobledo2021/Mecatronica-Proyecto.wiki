@@ -74,6 +74,11 @@ Tras agregar diferentes tablas para recubrir la rueda completamente tocaba crear
   <img src="https://github.com/user-attachments/assets/e6bd45d0-15bf-4a19-82e2-360935b51dde" alt="" width="370">
 </p>
 
+Después de tener un lateral, lo único que tenia que hacer es copiar la pieza pero en el otro lado del esqueleto. Para ello use la función reflejar en el plano XZ que lo dejó perfecto.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/87067e38-25dc-4102-a0ba-9e2e05ace71f" alt="" width="370">
+</p>
 
 
 
