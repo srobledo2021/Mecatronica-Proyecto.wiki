@@ -48,9 +48,7 @@ La primera version consistia en dibujar el boceto a papel y comenzar a diseñar.
 
 * Boceto: 
 
-El diseño se iba a hacer partiendo del siguiente esqueleto diseñado por el usuario de la plataforma [Thingiverse](https://www.thingiverse.com/) llamado
-
-[timmiclark](https://www.thingiverse.com/timmiclark). EL proyecto es concretamente el [PROTOTANK](https://www.thingiverse.com/thing:972768/files).
+El diseño se iba a hacer partiendo del siguiente esqueleto diseñado por el usuario de la plataforma [Thingiverse](https://www.thingiverse.com/) llamado [timmiclark](https://www.thingiverse.com/timmiclark). EL proyecto es concretamente el [PROTOTANK](https://www.thingiverse.com/thing:972768/files).
 
 Nuestro trabajo consistiria en diseñar la armadura exterior para que recubriese esta estructura ademas de guardar la bateria y los demas componentes hardware.
 
@@ -62,5 +60,9 @@ Lo primero que habia que hacer era el recubrimiento de los laterales. Para ello,
 
 Una vez creado este sketch, solo habia que darle grosor. Decidimos darle grosor a todo de 3 mm ya que queriamos que fuese resistente, pero no demasiado pesado y que usase mucho filamento.
 
-Después habia que recubrir la parte de arriba de las ruedas
+Después habia que recubrir la parte de arriba de las ruedas. Para ello pusimos una tabla arriba de las ruedas. Para unirlo a el sketch anterior estuvimos investigando hasta que encontramos este video con el que puedes aprender a crear caras y luego darles grosor.
+(https://youtu.be/d-JAkkMnHYI?si=C_pCLhjM0jRdwYi8). 
+El resumen del video es que existe una herramienta llamada Generador de forma en Part con la que primero debes generar bordes desde vertices y una vez tengas estos bordes generados, puedes crear ya la cara y luego simplemente extruyes esta cara. 
+
+Tras agregar diferentes tablas para recubrir la rueda completamente tocaba crear los agujeros para que estos laterales se uniesen al esqueleto. Esto se realizo simplementet con la opcion de cortar unos cilindros los cuales tenian el mismo diametro que los agujeros del esqueleto que partiamos.
 
