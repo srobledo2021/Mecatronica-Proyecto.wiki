@@ -13,8 +13,20 @@ Por último es necesario resaltar que el proyecto también nos ha enseñado a ll
 
 ## Ideas modulares para el futuro
 
-Una de las cosas más importantes del proyecto es la capacidad de escalabilidad, ya que con el 
- - Dispara, eralaidea inicial pero...
-   - Enhambre de tanques
-   - Infinidad de posibilidades
+Una de las cosas más importantes del proyecto es la capacidad de escalabilidad y con ello, nosotros mismos nos hemos puesto nuestros propios retos futuros, para futuras versiones. Quizás tú mismo, puedes intentarlo...
+
+   - Disparar por un cañón en la torreta
+   - Enjambre de tanques comunicados entre sí, que permitan disparar a un mismo objetivo
+   - Tanque con brazo robótico
+   - Tanque terrestre y al mismo tiempo acuático
+   - ¡Y millones de posibilidades más!
+
+
+
+Con todo esto, llegamos al fin del proyecto, esperamos que por muy pequeño que haya sido algo en nuestro repositorio, te haya servido de ayuda para afrontar tus retos. 
+
+## ✨ ¡Gracias por disfrutar la mecatrónica con nosotros! ✨
+
+Un saludo de los autores: Carlos, Javier y Sergio
+
  
