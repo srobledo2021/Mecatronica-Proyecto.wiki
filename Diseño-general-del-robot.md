@@ -97,6 +97,31 @@ Ibamos a empezar a imprimir estas tres piezas por separado cuando nos dimos cuen
 
 Aunque para esta versión tocaba rehacer la gran mayoría de los elementos, todo sería mas facil esta vez ya que ya nos habiamos enfrentado a muchos de los problemas y ya teniamos las ideas mas claras sobre el diseño.
 
+Lo primero que había que hacer era medir las nuevas dimensiones del robot y con ello generar el sketch. Pusimos un poco de espacio para que no hubiese posibilidad de colisión con las orugas.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9e2dce04-4604-4603-a801-df25d8010339" alt="" width="370">
+</p>
+
+Una vez esto, continuamos realizando los mismos pasos de las versiónes anteriores, intentando esta vez dejar mas espacio.
+En esta ocasión, se nos ocurrió dejar también una serie de reguillas por las que iban a pasar los diferentes cables que más tarde conectariamos con los motores y, además, proporcionaban un poco de ventilación a la propia placa. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4148f2df-ece5-4179-aada-73eeb60eb5e7" alt="" width="370">
+</p>
+
+Ahora tocaba hacer la parte central, la cual es la mas importante de todas, ya que tiene que tener el espacio suciciente para que entre la placa y todos los cables. 
+
+Primero hicimos una especie cubo en el que entraría la placa. Levantamos este hasta una altura en la que entraba la placa y todos los cables y además pudiese dejar hueco por si acaso. Con esto completado quedaba hacer los detalles para que parezca un tanque. Una vez acabado esto asi se veía nuestro diseño. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c36fc7a1-5a43-435b-8a5d-3efb3d82b381" alt="" width="370">
+  <img src="https://github.com/user-attachments/assets/cfc27dbc-bdec-48dd-bec3-c7972880e806" alt="" width="370">
+  <img src="https://github.com/user-attachments/assets/168de886-3a00-4b5f-87b0-5685615578b9" alt="" width="370">
+
+</p>
+
+
 
 
 
