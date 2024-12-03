@@ -59,13 +59,13 @@ Si no aparece el Serial Monitor, pulsar arriba a la derecha en:
 
 ![3](https://github.com/user-attachments/assets/1bf3e832-7dda-47f9-aa41-f4480f9eb222)
 
-    Después hacer click en 'VFlip' una o dos veces hasta que la cámara se muestre rotada ( en nuestro caso sí tenemos que rotar la imagen debido a la manera de acoplar la cámara en el hardware):
+Después hacer click en 'VFlip' una o dos veces hasta que la cámara se muestre rotada ( en nuestro caso sí tenemos que rotar la imagen debido a la manera de acoplar la cámara en el hardware):
 
-    ![image](https://github.com/user-attachments/assets/4b130d5f-2268-4456-9cc6-076b03d03e7b)
+![image](https://github.com/user-attachments/assets/03748a18-aad1-4bb3-b195-0b68f1adc629)
 
    Por último, hay que elegir la resolución de imagen, un formato mayor hará que la torreta apunte con mayor precisión más adelante al emplear openCV, sin embargo también requiere un coste computacional mayor y  puede tener cierto 'delay' cuando se retransmita el vídeo.
 
-    ![image](https://github.com/user-attachments/assets/08c64311-5a20-4c41-9140-ed846df05d34)   
+![image](https://github.com/user-attachments/assets/6fb3c35c-51d2-4776-8562-c6365564d152)
 
 Una vez se complete este paso:
 
