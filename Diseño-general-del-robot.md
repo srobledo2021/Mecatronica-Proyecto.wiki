@@ -52,11 +52,15 @@ El diseño se iba a hacer partiendo del siguiente esqueleto diseñado por el usu
 
 Nuestro trabajo consistiria en diseñar la armadura exterior para que recubriese esta estructura ademas de guardar la bateria y los demas componentes hardware.
 
-![Captura desde 2024-12-02 11-56-45](https://github.com/user-attachments/assets/18f7021c-7365-4513-8706-128ca1b4a8f8)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/18f7021c-7365-4513-8706-128ca1b4a8f8" alt="" width="370">
+</p>
 
 Lo primero que habia que hacer era el recubrimiento de los laterales. Para ello, creamos un sketch teniendo de referencia las medidas del esqueleto. 
 
-![Captura desde 2024-12-02 12-14-48](https://github.com/user-attachments/assets/c55b7e34-22a1-44ad-9acb-3ed2e7dd96d7)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c55b7e34-22a1-44ad-9acb-3ed2e7dd96d7" alt="" width="370">
+</p
 
 Una vez creado este sketch, solo habia que darle grosor. Decidimos darle grosor a todo de 3 mm ya que queriamos que fuese resistente, pero no demasiado pesado y que usase mucho filamento.
 
@@ -66,4 +70,6 @@ El resumen del video es que existe una herramienta llamada Generador de forma en
 
 Tras agregar diferentes tablas para recubrir la rueda completamente tocaba crear los agujeros para que estos laterales se uniesen al esqueleto. Esto se realizo simplementet con la opcion de cortar unos cilindros los cuales tenian el mismo diametro que los agujeros del esqueleto que partiamos.
 
-![Captura desde 2024-12-03 18-23-11](https://github.com/user-attachments/assets/e6bd45d0-15bf-4a19-82e2-360935b51dde)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e6bd45d0-15bf-4a19-82e2-360935b51dde" alt="" width="370">
+</p>
