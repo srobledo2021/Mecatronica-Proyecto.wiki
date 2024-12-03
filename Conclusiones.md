@@ -6,7 +6,7 @@ Además, este proyecto nos ha ayudado a comprender como unir distintos conocimie
 
 Nuestra idea inicial consistía en un robot de tipo oruga que fijase objetivos y pudiese dispararlos, evidentemente el resultado final es un tanto variado y a lo largo del proyecto se han ido descubriendo diversos problemas, como es el caso de fallos en medidas de diseños o de limitaciones en hardware o software que al principio se desconocían. Sin embargo, se ha aprendido a corregirlos y poder seguir adelante, que es lo más importante.
 
-Con ello se pretende resaltar que la idea inicial de un tanque que pudiese disparar, resultaba mucho más lejana de lo que se pensaba, pero tampoco inalcanzable. Por eso, tras este proyecto, sabemos que podría implementarse sin problemas.
+Con ello se pretende resaltar que la idea inicial de un tanque que pudiese disparar, resultaba mucho más lejana de lo que se pensaba, pero tampoco inalcanzable. Por eso, tras este proyecto, sabemos que ahora puede implementarse sin problemas.
 
 Este proyecto nos ha servido como un acercamiento a problemas de mecatrónica que se encuentran día a día en el mundo real en proyectos muchísimo más ambiciosos, permitiéndonos poder plantear la forma de organizar las fases del proyecto, de otras nuevas maneras que al principio desconocíamos. 
 Por último es necesario resaltar que el proyecto también nos ha enseñado a llevar una cierta organización para trabajar en conjunto, que finalmente nos ha servido para compenetrarnos de forma muy positiva y ayudarnos unos a otros y conocer nuestros puntos fuertes y debilidades.
