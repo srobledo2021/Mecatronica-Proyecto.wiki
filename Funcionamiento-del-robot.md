@@ -42,12 +42,14 @@ Una vez instalado, continuar con los siguientes pasos:
 
 1. Ejecutar el código CameraWebServer (se encuentra en este repositorio) en la ESP32. Seleccionar el puerto correspondiente y de nombre de board: ESP32 Wrover Module. Para ello es necesario conectar la ESP con un cable de extremos USB-C y USB.
 
- ![image](https://github.com/user-attachments/assets/5e94e671-bdf9-4bf7-b675-d10db8bbffc6)
+![1](https://github.com/user-attachments/assets/8668fd5e-9feb-4e72-bf2b-945dd7b2aa3e)
+
 
 2. Usar la URL mostrada en el Serial Monitor del IDE de Ardino:
 
    
-![image](https://github.com/user-attachments/assets/e6685c67-f598-4a95-ac1a-88d859cc66a3)
+![2](https://github.com/user-attachments/assets/8665b857-d22a-42a5-af49-6f50908276d7)
+
 
 Si no aparece el Serial Monitor, pulsar arriba a la derecha en:
 
@@ -55,7 +57,7 @@ Si no aparece el Serial Monitor, pulsar arriba a la derecha en:
 
 3. El código tarda en subirse. Una vez subido, abrir la página web de la url dada y hacer click en 'start stream':
 
-   ![image](https://github.com/user-attachments/assets/98801405-aaad-4e0c-a981-b76d0d67deab)
+![3](https://github.com/user-attachments/assets/1bf3e832-7dda-47f9-aa41-f4480f9eb222)
 
     Después hacer click en 'VFlip' una o dos veces hasta que la cámara se muestre rotada ( en nuestro caso sí tenemos que rotar la imagen debido a la manera de acoplar la cámara en el hardware):
 
