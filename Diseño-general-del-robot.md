@@ -135,8 +135,8 @@ Como he dicho anteriormente, esta versión era unicamente para la parte de arrib
 Finalmente quedó así 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/49e9eb68-4d07-4a98-ada5-c3cba79067fe" alt="" width="370">
-  <img src="https://github.com/user-attachments/assets/3e62b459-aada-4434-874c-240679491891" alt="" width="370">
-  <img src="https://github.com/user-attachments/assets/50524e6b-3bb0-4400-8857-a8e57637f7b1" alt="" width="370">
+  <img src="https://github.com/user-attachments/assets/49e9eb68-4d07-4a98-ada5-c3cba79067fe" alt="" width="350">
+  <img src="https://github.com/user-attachments/assets/3e62b459-aada-4434-874c-240679491891" alt="" width="350">
+  <img src="https://github.com/user-attachments/assets/50524e6b-3bb0-4400-8857-a8e57637f7b1" alt="" width="350">
 </p>
 
