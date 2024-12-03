@@ -27,10 +27,9 @@ Las piezas necesarias se encuentran en la carpeta [tank_stl](https://github.com/
    - 📏 `X1 center_surface.stl`
 
 ---
-
 # Montaje paso a paso
 
-# Planos y diseño
+## Planos y diseño
 
 Todo el diseño del robot se ha realizado en la plataforma de FreeCad.
 
@@ -134,3 +133,113 @@ Finalmente, quedó así:
 </p>
 
 La parte de arriba y demás estructuras agregadas después se mencionan en otras páginas.
+
+Tú dijiste:
+mete si quieres alguna cosa para que quede el readme mas bonito
+ChatGPT Plus
+ChatGPT
+
+# 🛠️ Montaje paso a paso
+
+# 📐 Planos y diseño
+
+Todo el diseño del robot se ha realizado en la plataforma **FreeCad**.
+
+Para empezar, nos inspiramos en una mezcla de diferentes tanques reales y bocetos, ya que buscábamos algo realista pero no excesivamente complejo. Los tanques reales poseen muchísimos detalles que podrían complicar nuestro trabajo.
+
+<p align="center">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRSNq7ZiGQAVwOj98IlsaGanaIwZhD9CdBCw&s" alt="" width="300">
+  <img src="https://github.com/user-attachments/assets/92d6b9b8-428d-40f7-984e-83b21792b252" alt="" width="370">
+</p>
+
+---
+
+### ✨ Versión 1
+
+El diseño partió del siguiente esqueleto diseñado por el usuario de la plataforma [Thingiverse](https://www.thingiverse.com/) llamado [timmiclark](https://www.thingiverse.com/timmiclark). El proyecto es concretamente el [PROTOTANK](https://www.thingiverse.com/thing:972768/files).
+
+Nuestro trabajo consistiría en diseñar la armadura exterior para cubrir esta estructura, además de alojar la batería y demás componentes hardware.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/18f7021c-7365-4513-8706-128ca1b4a8f8" alt="" width="370">
+</p>
+
+#### 📏 Diseño inicial
+
+Lo primero que había que hacer era el recubrimiento de los laterales. Para ello, creamos un *sketch* tomando de referencia las medidas del esqueleto.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c55b7e34-22a1-44ad-9acb-3ed2e7dd96d7" alt="" width="370">
+</p>
+
+Una vez creado el *sketch*, solo había que darle grosor. Optamos por un grosor de **3 mm**, buscando un equilibrio entre resistencia y peso.
+
+Posteriormente, creamos una cubierta para la parte superior de las ruedas. Investigando, encontramos [este video](https://youtu.be/d-JAkkMnHYI?si=C_pCLhjM0jRdwYi8) que explica cómo generar caras y darles grosor utilizando la herramienta **Generador de Forma** en *Part*. ¡Muy útil!
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e6bd45d0-15bf-4a19-82e2-360935b51dde" alt="" width="370">
+</p>
+
+#### 🔄 Copia simétrica
+
+Con un lateral terminado, usamos la función **Reflejar en el plano XZ** para duplicarlo al otro lado del esqueleto. Así quedó perfectamente alineado.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/87067e38-25dc-4102-a0ba-9e2e05ace71f" alt="" width="370">
+</p>
+
+Sin embargo, notamos varios problemas con las uniones, lo que podría complicar la impresión. Decidimos guardar esta versión y empezar de nuevo.
+
+---
+
+### ✨ Versión 2
+
+Incorporamos los ajustes de la versión anterior y añadimos la parte inferior, un simple cubo de **3 mm de grosor**. Creamos agujeros para los tornillos utilizando cilindros cortados.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/652f4359-5350-4e28-b821-bfbf3c0c247c" alt="" width="370">
+</p>
+
+#### ⚠️ Problemas inesperados
+
+Al colocar las orugas, descubrimos que las piezas no encajaban correctamente. Decidimos guardar esta versión y comenzar una nueva, rehaciendo los *sketches*.
+
+---
+
+### ✨ Versión 3
+
+En esta versión, replanteamos la mayoría de los elementos, aprovechando lo aprendido en las anteriores. Ajustamos las dimensiones para evitar colisiones con las orugas y dejamos espacio adicional para los cables.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9e2dce04-4604-4603-a801-df25d8010339" alt="" width="370">
+</p>
+
+#### 🌀 Nuevas ideas
+
+Incluimos rejillas para los cables de los motores y para proporcionar ventilación a la placa base. Esto mejoró tanto la funcionalidad como la estética.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4148f2df-ece5-4179-aada-73eeb60eb5e7" alt="" width="370">
+</p>
+
+#### 🚧 Problemas técnicos
+
+Aunque la estructura central parecía adecuada, aparecieron errores al previsualizar para imprimir: piezas desaparecían o no se visualizaban correctamente. Esto nos obligó a guardar la versión y empezar desde cero otra vez.
+
+---
+
+### ✨ Versión 4
+
+Esta versión se centró exclusivamente en la parte superior. Creamos nuevamente el cubo que aloja la placa, con menor altura y mayor cuidado en los detalles. Finalmente, el resultado fue satisfactorio:
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/49e9eb68-4d07-4a98-ada5-c3cba79067fe" alt="" width="350">
+  <img src="https://github.com/user-attachments/assets/3e62b459-aada-4434-874c-240679491891" alt="" width="350">
+  <img src="https://github.com/user-attachments/assets/50524e6b-3bb0-4400-8857-a8e57637f7b1" alt="" width="350">
+</p>
+
+---
+
+### 🎉 Conclusión
+
+A través de múltiples iteraciones, logramos un diseño funcional y optimizado para impresión 3D. El proyecto se detalla en otras páginas, con instrucciones específicas para los ensamblajes adicionales.
