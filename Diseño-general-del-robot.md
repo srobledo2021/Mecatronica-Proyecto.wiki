@@ -118,7 +118,12 @@ Primero hicimos una especie cubo en el que entraría la placa. Levantamos este h
   <img src="https://github.com/user-attachments/assets/c36fc7a1-5a43-435b-8a5d-3efb3d82b381" alt="" width="370">
   <img src="https://github.com/user-attachments/assets/cfc27dbc-bdec-48dd-bec3-c7972880e806" alt="" width="370">
   <img src="https://github.com/user-attachments/assets/168de886-3a00-4b5f-87b0-5685615578b9" alt="" width="370">
+</p>
 
+Nos hibamos a poner a imprimir las cosas pero la parte central nos empezo a dar diferentes errores. En algunos casos desaparecian cosas y en otros, al previsualizar, no salía como queriamos. Pasaban cosas como que, teniendo todo sin visualizar, había cosas que salían y creemos que esa es la razón de estos errores de impresión. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9f31a2a6-234a-4fcc-9f37-9b8d2cc27939" alt="" width="750">
 </p>
 
 
