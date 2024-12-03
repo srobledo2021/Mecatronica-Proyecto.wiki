@@ -3,6 +3,17 @@ Todos estos problemas, se exponen junto con la solución encontrada para cada un
 ## Problemas de diseño
 
 ---
+### Guardabarros laterales
+
+Problema: a la hora de realizar el diseño, se crean unos guardabarros laterales que finalmente no se incluyen en el proyecto final. Esto es debido a un problema de medidas, ya que en diseño no se tuvo en cuenta la altura de las cadenas de la oruga
+
+![image](https://github.com/user-attachments/assets/5bfcc315-4eff-4127-b554-06d78aff9214)
+
+Solución:
+
+Rediseño de piezas para poder elevar ligeramente los guardabarros.
+
+---
 
 ### Longitud del cable de la ESP32
 
