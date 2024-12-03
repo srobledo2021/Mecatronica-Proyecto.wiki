@@ -44,10 +44,6 @@ Para empezar, nos inspiramos en una mezcla de diferentes tanques reales y boceto
 
 ### Version 1
 
-La primera version consistia en dibujar el boceto a papel y comenzar a diseñar.
-
-* Boceto: 
-
 El diseño se iba a hacer partiendo del siguiente esqueleto diseñado por el usuario de la plataforma [Thingiverse](https://www.thingiverse.com/) llamado [timmiclark](https://www.thingiverse.com/timmiclark). EL proyecto es concretamente el [PROTOTANK](https://www.thingiverse.com/thing:972768/files).
 
 Nuestro trabajo consistiria en diseñar la armadura exterior para que recubriese esta estructura ademas de guardar la bateria y los demas componentes hardware.
