@@ -140,3 +140,4 @@ Finalmente quedó así
   <img src="https://github.com/user-attachments/assets/50524e6b-3bb0-4400-8857-a8e57637f7b1" alt="" width="350">
 </p>
 
+La parte de arriba y demás estructuras agregadas después se mencionan en otras páginas.
