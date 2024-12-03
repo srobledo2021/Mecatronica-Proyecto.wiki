@@ -25,7 +25,7 @@ Una de las cosas más importantes del proyecto es la capacidad de escalabilidad 
 
 Con todo esto, llegamos al fin del proyecto, esperamos que por muy pequeño que haya sido algo en nuestro repositorio, te haya servido de ayuda para afrontar tus retos. 
 
-## ✨ ¡Gracias por disfrutar la mecatrónica con nosotros! ✨
+## ✨ ¡Gracias por disfrutar de la mecatrónica con nosotros! ✨
 
 Un saludo de los autores: Carlos, Javier y Sergio
 
