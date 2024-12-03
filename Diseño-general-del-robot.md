@@ -73,3 +73,5 @@ Tras agregar diferentes tablas para recubrir la rueda completamente tocaba crear
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e6bd45d0-15bf-4a19-82e2-360935b51dde" alt="" width="370">
 </p>
+
+
