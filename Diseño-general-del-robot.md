@@ -86,3 +86,6 @@ Aunque parecia que todo estaba muy bien, habia muchas partes que no estaban unid
 
 La version dos comenzo realizando los cambios anteriores. Tras esto creamos la parte de abajo. Es unicamente un cubo con 3 mm de grosor. Hicimos agujeros para mas tarde meter ahi los tornillos de la misma manera que los laterales, usando corte con cilindros. 
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/652f4359-5350-4e28-b821-bfbf3c0c247c" alt="" width="370">
+</p>
