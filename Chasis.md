@@ -19,6 +19,7 @@ En la parte inferior del chasis, se han diseñado unas ranuras específicamente 
 
 ## Soporte de batería
 
+![image](https://github.com/user-attachments/assets/3b642484-5b9d-4bbb-9523-3a2063502e13)
 
 
 Se ha estudiado la manera más óptima de colocar la batería y con ello se ha llegado a la conclusión de que lo más óptimo en nuestro diseño, es la inclusión de un pequeño cajón que pueda quitarse y ponerse de manera voluntaria. Además se ha implementado para encontrarse aislado del resto de componentes electrónicos para evitar que se sobrecalienten. 
