@@ -80,5 +80,9 @@ Después de tener un lateral, lo único que tenia que hacer es copiar la pieza p
   <img src="https://github.com/user-attachments/assets/87067e38-25dc-4102-a0ba-9e2e05ace71f" alt="" width="370">
 </p>
 
+Aunque parecia que todo estaba muy bien, habia muchas partes que no estaban unidas y esto supondria un problema a la hora de imprimir todo, por lo que tomamos la decision de guardar esta version por si acaso y empezar una nueva corrigiendo pero con esos errores correguidos.
 
+### Version 2
+
+La version dos comenzo realizando los cambios anteriores. Tras esto creamos la parte de abajo. Es unicamente un cubo con 3 mm de grosor. Hicimos agujeros para mas tarde meter ahi los tornillos de la misma manera que los laterales, usando corte con cilindros. 
 
