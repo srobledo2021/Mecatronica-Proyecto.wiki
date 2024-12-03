@@ -23,7 +23,7 @@ En la parte inferior del chasis, se han diseñado unas ranuras específicamente 
 
 
 Se ha estudiado la manera más óptima de colocar la batería y con ello se ha llegado a la conclusión de que lo más óptimo en nuestro diseño, es la inclusión de un pequeño cajón que pueda quitarse y ponerse de manera voluntaria. Además se ha implementado para encontrarse aislado del resto de componentes electrónicos para evitar que se sobrecalienten. 
-Sin embargo lo más destacable del diseño es que permite la colocación de la batería de forma vertical u horizontal y de ambas maneras, se mantiene firme. De forma horizontal, también permite que se pueda dejar sin problemas mientras se carga.
+Sin embargo lo más destacable del diseño es que permite la colocación de la batería de forma vertical u horizontal y de ambas maneras, se mantiene firme. De forma horizontal, también permite que se pueda dejar sin problemas mientras se carga la propia batería.
 
 
 ![WhatsApp Image 2024-12-03 at 18 44 32 (2)](https://github.com/user-attachments/assets/2215b1ce-fd35-4909-b16f-9967db1335ef)
