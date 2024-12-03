@@ -66,3 +66,4 @@ El resumen del video es que existe una herramienta llamada Generador de forma en
 
 Tras agregar diferentes tablas para recubrir la rueda completamente tocaba crear los agujeros para que estos laterales se uniesen al esqueleto. Esto se realizo simplementet con la opcion de cortar unos cilindros los cuales tenian el mismo diametro que los agujeros del esqueleto que partiamos.
 
+![Captura desde 2024-12-03 18-23-11](https://github.com/user-attachments/assets/e6bd45d0-15bf-4a19-82e2-360935b51dde)
