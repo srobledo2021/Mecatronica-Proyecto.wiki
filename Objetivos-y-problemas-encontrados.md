@@ -72,3 +72,14 @@ Solución:
 Este problema puede tener diversas soluciones, las cuales todas llegan al mismo resultado: orientar el servo para que cuando apunte recto, este sea el punto medio y desde ahí, 90º a cada lado. 
 
 La solución más óptima consistiría en girar la pieza sobre la que se atornilla el servo, para ello habría que rediseñar esta pieza y situar los huecos de tornillos en los lugares necesarios, una vez sea rotada 90º.
+
+
+### Problema de las librerías
+
+En un primer momento, nuestra idea era que el robot estuviera teleoperado y detectando personas al mismo tiempo. Sin embargo, al intentar mezclar estos códigos no funcionó. Inicialmente pensábamos que era porque la placa ESP32 no soportaba WiFi y Bluetooth al mismo tiempo. Pero al buscar en la hoja de especificaciones de esta placa, vimos que ambos protocolos estaban soportados de forma simultánea.
+
+Tras esto, nos pusimos manos a la obra para intentar remediar el problema. En este proceso, nos dimos cuenta de que el problema venía a raíz de que las bibliotecas de [Bluepad32](https://bluepad32.readthedocs.io/en/latest/) y la biblioteca del WiFi no son compatibles, ya que, cuando intentas usar el Bluetooth con el WiFi, este no envía imagen, y si intentas usar el WiFi con el Bluetooth, da un error al flashear el código a la ESP32. Esto ocurre porque, al flashear los códigos a la placa, en la configuración de la misma tienes que seleccionar una distinta en cada caso.
+
+### Solución
+
+Para esta versión del código, aún no hemos encontrado ninguna solución aplicable. Pero está previsto para futuras versiones el desarrollo de una librería única capaz de conectarse a controladores remotos y transmitir imágenes de forma simultánea.
