@@ -89,8 +89,7 @@ Una vez se complete este paso:
 
 ## Teleoperación
 
-![imagen](https://github.com/user-attachments/assets/e6ad793f-3e7e-4815-a460-f34c5f5b3713)
-
+![imagen](https://github.com/user-attachments/assets/bc72f19b-fda8-40f2-bd7d-a5e34b10d033)
 
 1. Ejecutar el código "ControllerEsp.ino" (se encuentra en este repositorio) en la ESP32. Seleccionar el puerto correspondiente y de nombre de board: ESP32 Wrover Module. Para ello es necesario conectar la ESP con un cable de extremos USB-C y USB.
 
