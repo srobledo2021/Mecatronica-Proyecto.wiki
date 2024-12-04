@@ -6,3 +6,5 @@ En el directorio de ficheros .stl, se encuentra una pieza llamada [laser_suj](ht
 Esto es debido a que va a depender del tamaño del láser ( si es que se quiere utilizar uno). En nuestro caso, se ha realizado específicamente para un láser cuyo radio es de 7mm.
 
 ![image](https://github.com/user-attachments/assets/3acf49c0-e3f7-47e4-911e-bc0581a10be1)
+
+![WhatsApp Image 2024-12-04 at 11 21 11](https://github.com/user-attachments/assets/4d384018-5503-4cbb-9171-b4a4c9097e53)
