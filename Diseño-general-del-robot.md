@@ -60,6 +60,54 @@ Es importante ahora abrir las rejillas de esta última pieza para introducir los
 
 ![image](https://github.com/user-attachments/assets/3f58e39f-99e6-482e-ba26-6b35a361ceb5)
 
+![image](https://github.com/user-attachments/assets/b6613d1a-bcdd-48b5-a0d4-a25f319910df)
+
+![image](https://github.com/user-attachments/assets/63d92cc0-4fde-41f1-957b-43c537c901b9)
+
+Después de ello, se va a montar el chasis principal, para conseguirlo, se introduce la charger_case a la pieza main_chasis:
+
+![image](https://github.com/user-attachments/assets/782b84dd-09c3-47a4-b3a2-30db4080bab9)
+
+A continuación se centra la pieza y se introduce pasando los cilindros de cobre por las aperturas:
+
+![image](https://github.com/user-attachments/assets/27998fd5-fb0f-4518-8558-d330cb3cf991)
+
+Para la parte superior, se va a unir el servo a la pieza de servo_base utilizando un tornillo de estrella M1.6*8:
+
+![image](https://github.com/user-attachments/assets/f12496a9-729a-478a-a228-53c3edbe28c8)
+
+Visto desde la parte de abajo: 
+
+![image](https://github.com/user-attachments/assets/b0a94540-e95b-40b6-b971-ef682642b6ab)
+
+Ahora tenemos que unir esta pieza a la pieza chasis_cover de la siguiente manera: 
+
+![image](https://github.com/user-attachments/assets/c52c6643-69e6-4891-8aeb-825553c5e0f3)
+
+![image](https://github.com/user-attachments/assets/81dd024b-b3ee-40d4-8b7a-4fc0f95ea084)
+
+Para ello se utilizan 4 tornillos de cabeza hexagonal M3*12 con sus respectivas tuercas M2 .
+
+A continuación se  introduce el cable del servo por la ranura interior de la pieza machine_gun y se saca por la ranura trasera. Se introduce el servo en la abertura de la pieza:
+
+![WhatsApp Image 2024-12-07 at 20 02 49](https://github.com/user-attachments/assets/968acc11-1d6f-4c6b-82b1-3d3d39e777c7)
+
+![image](https://github.com/user-attachments/assets/93f61e04-d415-483a-8404-6dab8957a7f4)
+
+Es el momento de la ESP32. Para ello, se necesitan 2 tornillos de estrella M1.6*16 y 2 tuercas M1.6, además del respectivo soporte de plástico del propio kit para la sujeción de la placa ESP:
+
+![image](https://github.com/user-attachments/assets/be5db408-6c81-4524-baea-a183a8a1fa18)
+
+![image](https://github.com/user-attachments/assets/bb6b7144-1fd4-4df7-a042-5c609dbb9d55)
+
+Es importante introducir el cable de la ESP32 que conecta con la placa arduino, de la siguiente manera: 
+
+![image](https://github.com/user-attachments/assets/d6856b95-e115-48cc-88aa-49e3770d72fd)
+
+Con todo ello, debería de quedar de la siguiente manera: 
+
+
+
 ---
 # 📐 Planos y diseño
 
