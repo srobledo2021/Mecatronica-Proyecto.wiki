@@ -28,6 +28,22 @@ Las piezas necesarias se encuentran en la carpeta [tank_stl](https://github.com/
 
 ---
 # 🛠️ Montaje paso a paso
+
+![image](https://github.com/user-attachments/assets/849cca3e-7c69-4054-b292-335667de63ba)
+
+Lo primero de todo será juntar las piezas de wheel entre las piezas wheel_inner_frame y wheel_frame. De manera que para cada lateral queden 3 wheel entre una wheel_inner_frame y una wheel_frame. En esta foto se ve como quedan las 3 piezas wheel encima de una pieza wheel_frame:
+
+![image](https://github.com/user-attachments/assets/b9f5df59-f99a-4231-99a0-714fb249e765)
+
+La segunda parte, consistirá en, una a una, unir todas las wheel_part con una pieza pin entre ellas, una vez se haya montado la oruga entera, deben de pegarse los extremos para que las piezas pin no se salgan de sus ranuras: 
+
+![image](https://github.com/user-attachments/assets/32651086-89b4-43cc-9694-5ef54cdac7e8)
+
+Después se juntan todas estas piezas, junto a dos motores para formar un lateral del tanque: 
+
+![image](https://github.com/user-attachments/assets/e81a3a83-f4c3-43da-8d65-8386a1acdf1f)
+
+
 ---
 # 📐 Planos y diseño
 
