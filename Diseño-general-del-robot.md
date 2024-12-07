@@ -86,7 +86,7 @@ Ahora tenemos que unir esta pieza a la pieza chasis_cover de la siguiente manera
 
 ![image](https://github.com/user-attachments/assets/81dd024b-b3ee-40d4-8b7a-4fc0f95ea084)
 
-Para ello se utilizan 4 tornillos de cabeza hexagonal M3*12 con sus respectivas tuercas M2 .
+Para ello se utilizan 4 tornillos de cabeza hexagonal M3*12 con sus respectivas tuercas M2 . Debemos de tener en cuenta que el hueco de la parte trasera de chasis_cover, se utilizará para introducir los cables y conectarlos desde la placa hasta la cámara.
 
 A continuación se  introduce el cable del servo por la ranura interior de la pieza machine_gun y se saca por la ranura trasera. Se introduce el servo en la abertura de la pieza:
 
@@ -104,8 +104,9 @@ Es importante introducir el cable de la ESP32 que conecta con la placa arduino, 
 
 ![image](https://github.com/user-attachments/assets/d6856b95-e115-48cc-88aa-49e3770d72fd)
 
-Con todo ello, debería de quedar de la siguiente manera: 
+Con todo ello, debería de quedar de la siguiente manera, pero teniendo en cuenta que estas piezas se encuentran atornilladas y solo se muestran de esta manera para la mejor comprensión: 
 
+![image](https://github.com/user-attachments/assets/106c3903-59ed-4f10-986d-9f90c0c78327)
 
 
 ---
