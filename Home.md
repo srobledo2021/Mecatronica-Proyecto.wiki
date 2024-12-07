@@ -33,7 +33,7 @@ Conoce a los integrantes del grupo que están detrás de este proyecto:
 
 8. ### [**Extra: láser**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Extra-laser)
 
-9. ### [**Fotos y vídeos**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Fotos-y-v%C3%ADdeos)
+9. ### [**Fotos y vídeos de la impresión 3D**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Fotos-y-v%C3%ADdeos-impresi%C3%B3n-de-piezas)
 
 10. ### [**Conclusiones**](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki/Conclusiones)
 
