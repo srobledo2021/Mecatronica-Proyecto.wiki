@@ -4,6 +4,8 @@
 
 ![WhatsApp Image 2024-12-01 at 23 41 19](https://github.com/user-attachments/assets/9442e28b-9073-4daf-857a-d3a543cc3ec3)
 
+![image](https://github.com/user-attachments/assets/104d21d6-a3a4-4887-a325-67c432d4cd58)
+
 
 ## 🌟 **Equipo del Proyecto**
 
