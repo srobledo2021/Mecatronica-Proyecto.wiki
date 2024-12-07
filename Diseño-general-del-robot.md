@@ -46,7 +46,19 @@ Después se juntan todas estas piezas, junto a dos motores para formar un latera
 
 ![image](https://github.com/user-attachments/assets/e81a3a83-f4c3-43da-8d65-8386a1acdf1f)
 
-Es necesario atornillar las piezas como aparece en la fotografía, usamos dos tornillos de cabeza hexagonal M3x30  y dos tuercas M3
+Es necesario atornillar las piezas como aparece en la fotografía, usamos dos tornillos de cabeza hexagonal M3*30  y dos tuercas M3
+
+![image](https://github.com/user-attachments/assets/28bd10c4-4d79-4329-8768-eead9cb4ca2f)
+
+Este paso se debe hacer dos veces, una para cada estructura de oruga. A continuación se emplean 4 tornillos de cabeza hexagonal M3*10 unidos a 4 cilindros de cobre de doble paso M3*40 para unir estas dos partes a la center_surface:
+
+![image](https://github.com/user-attachments/assets/4908fc84-9d4b-4b16-85fe-3dfe63ce6029)
+
+![image](https://github.com/user-attachments/assets/d639e053-f701-4f9b-8685-2928479186df)
+
+Es importante ahora abrir las rejillas de esta última pieza para introducir los cables de los motores y que puedan alcanzar así la placa.
+
+![image](https://github.com/user-attachments/assets/3f58e39f-99e6-482e-ba26-6b35a361ceb5)
 
 ---
 # 📐 Planos y diseño
