@@ -50,7 +50,7 @@ Es necesario atornillar las piezas como aparece en la fotografía, usamos dos to
 
 ![image](https://github.com/user-attachments/assets/28bd10c4-4d79-4329-8768-eead9cb4ca2f)
 
-Este paso se debe hacer dos veces, una para cada estructura de oruga. A continuación se emplean 4 tornillos de cabeza hexagonal M3*10 unidos a 4 cilindros de cobre de doble paso M3*40 para unir estas dos partes a la center_surface:
+Este paso se debe hacer dos veces, una para cada estructura de oruga. A continuación se emplean 4 tornillos de cabeza hexagonal M3* 10 unidos a 4 cilindros de cobre de doble paso M3*40, para unir estas dos partes a la center_surface:
 
 ![image](https://github.com/user-attachments/assets/4908fc84-9d4b-4b16-85fe-3dfe63ce6029)
 
@@ -60,9 +60,10 @@ Es importante ahora abrir las rejillas de esta última pieza para introducir los
 
 ![image](https://github.com/user-attachments/assets/3f58e39f-99e6-482e-ba26-6b35a361ceb5)
 
-![image](https://github.com/user-attachments/assets/b6613d1a-bcdd-48b5-a0d4-a25f319910df)
+![image](https://github.com/user-attachments/assets/d89d0a08-36ca-4c58-a008-5e9d3f010c17)
 
-![image](https://github.com/user-attachments/assets/63d92cc0-4fde-41f1-957b-43c537c901b9)
+![image](https://github.com/user-attachments/assets/661e3b7c-3cff-4558-bec1-61f7abac618f)
+
 
 Después de ello, se va a montar el chasis principal, para conseguirlo, se introduce la charger_case a la pieza main_chasis:
 
