@@ -89,6 +89,7 @@ Ahora tenemos que unir esta pieza a la pieza chasis_cover de la siguiente manera
 
 Para ello se utilizan 4 tornillos de cabeza hexagonal M3*12 con sus respectivas tuercas M2 . Debemos de tener en cuenta que el hueco de la parte trasera de chasis_cover, se utilizará para introducir los cables y conectarlos desde la placa hasta la cámara.
 
+Es importante pegar las latera_left_gun y lateral_right gun a los laterales de la machine_gun antes del montaje siguiente.
 A continuación se  introduce el cable del servo por la ranura interior de la pieza machine_gun y se saca por la ranura trasera. Se introduce el servo en la abertura de la pieza:
 
 ![WhatsApp Image 2024-12-07 at 20 02 49](https://github.com/user-attachments/assets/968acc11-1d6f-4c6b-82b1-3d3d39e777c7)
