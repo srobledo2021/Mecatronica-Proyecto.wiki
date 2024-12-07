@@ -29,6 +29,9 @@ Las piezas necesarias se encuentran en la carpeta [tank_stl](https://github.com/
 ---
 # 🛠️ Montaje paso a paso
 
+Es importante conocer ciertas especificaciones originales del kit de Elegoo original, como los nombres de ciertos tornillos o tuercas, por ello se ofrece este enlace para la correcta comprensión: 
+(https://drive.google.com/drive/folders/1hACczXN-CzxTFHsO3yrLW7QJ1HhHiZJJ)
+
 ![image](https://github.com/user-attachments/assets/849cca3e-7c69-4054-b292-335667de63ba)
 
 Lo primero de todo será juntar las piezas de wheel entre las piezas wheel_inner_frame y wheel_frame. De manera que para cada lateral queden 3 wheel entre una wheel_inner_frame y una wheel_frame. En esta foto se ve como quedan las 3 piezas wheel encima de una pieza wheel_frame:
@@ -43,6 +46,7 @@ Después se juntan todas estas piezas, junto a dos motores para formar un latera
 
 ![image](https://github.com/user-attachments/assets/e81a3a83-f4c3-43da-8d65-8386a1acdf1f)
 
+Es necesario atornillar las piezas como aparece en la fotografía, usamos dos tornillos de cabeza hexagonal M3x30  y dos tuercas M3
 
 ---
 # 📐 Planos y diseño
