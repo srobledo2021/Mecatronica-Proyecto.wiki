@@ -124,7 +124,7 @@ Para empezar, nos inspiramos en una mezcla de diferentes tanques reales y boceto
 </p>
 
 ---
-
+### ✨ Versión 1
 ### ✨ Versión 1
 
 El diseño partió del siguiente esqueleto diseñado por el usuario de la plataforma [Thingiverse](https://www.thingiverse.com/) llamado [timmiclark](https://www.thingiverse.com/timmiclark). El proyecto es concretamente el [PROTOTANK](https://www.thingiverse.com/thing:972768/files).
