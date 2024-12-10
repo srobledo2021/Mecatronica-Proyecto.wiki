@@ -124,7 +124,12 @@ Para empezar, nos inspiramos en una mezcla de diferentes tanques reales y boceto
 </p>
 
 ---
-### ✨ Versión 1
+### ✨ Bocetos iniciales
+
+![WhatsApp Image 2024-12-10 at 19 01 36](https://github.com/user-attachments/assets/867f00cd-5ed0-4b7d-9402-5150702647b4)
+
+![WhatsApp Image 2024-12-10 at 19 01 36 (1)](https://github.com/user-attachments/assets/3b1e6b52-cadc-4c6c-9cc2-15d970f2a083)
+
 ### ✨ Versión 1
 
 El diseño partió del siguiente esqueleto diseñado por el usuario de la plataforma [Thingiverse](https://www.thingiverse.com/) llamado [timmiclark](https://www.thingiverse.com/timmiclark). El proyecto es concretamente el [PROTOTANK](https://www.thingiverse.com/thing:972768/files).
