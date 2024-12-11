@@ -220,7 +220,7 @@ En el momento que nos ibamos a poner a imprimir, la parte central empezó a dar 
   <img src="https://github.com/user-attachments/assets/9f31a2a6-234a-4fcc-9f37-9b8d2cc27939" alt="" width="750">
 </p>
 
-Estos errores ocurren al borrar elementos a la hora de crear los espejos y como la mejor opción que encontramos fue repetir el proceso. Decidimos guardar esta versión y empezar una nueva, arrancando desde la creación de la parte de arriba.
+Estos errores ocurren al borrar elementos a la hora de crear los espejos y la mejor opción que encontramos fue repetir el proceso. Decidimos guardar esta versión y empezar una nueva, arrancando desde la creación de la parte de arriba.
 
 
 ---
