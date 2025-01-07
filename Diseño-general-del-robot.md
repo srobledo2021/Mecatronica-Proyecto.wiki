@@ -114,10 +114,10 @@ Con todo ello, debería de quedar de la siguiente manera, pero teniendo en cuent
 ---
 # 📐 Planos y diseño
 
-![Captura desde 2025-01-07 18-40-47](https://github.com/user-attachments/assets/8131ef10-8ff0-448f-ada7-f8ac1b85ebdc)
+![Captura desde 2025-01-07 18-51-46](https://github.com/user-attachments/assets/f55bf9ad-d6d5-4d20-9c6a-6398ed0498fd)
+
 
 Todo el diseño del robot se ha realizado en la plataforma **FreeCad**.
-![Captura desde 2025-01-07 18-40-47](https://github.com/user-attachments/assets/8131ef10-8ff0-448f-ada7-f8ac1b85ebdc)
 
 
 Para empezar, nos inspiramos en una mezcla de diferentes tanques reales y bocetos, ya que buscábamos algo realista pero no excesivamente complejo. Los tanques reales poseen muchísimos detalles que podrían complicar nuestro trabajo.
@@ -218,7 +218,7 @@ Primero hicimos una especie de cubo en el que entraría la placa. Levantamos est
 
 #### 🚧 Problemas técnicos
 
-En el momento que nos ibamos a poner a imprimir, la parte central empezó a dar diferentes errores. En algunos casos desaparecían cosas y en otros, al previsualizar, no salía como queríamos. Pasaban cosas como que, teniendo todo sin visualizar, había cosas que salían. Creemos que esa fue la razón de estos errores de impresión.
+En el momento que nos ibamos a poner a imprimir, la parte central empezó a dar diferentes errores ya que al hacer espejo y cambiar las piezas , estas pueden llegar a cambiar tambien y esto nos generaba errores. Entonces decidimos borrar la parte central y comenzar otra version.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9f31a2a6-234a-4fcc-9f37-9b8d2cc27939" alt="" width="750">
