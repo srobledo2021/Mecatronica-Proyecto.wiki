@@ -114,7 +114,11 @@ Con todo ello, debería de quedar de la siguiente manera, pero teniendo en cuent
 ---
 # 📐 Planos y diseño
 
+![Captura desde 2025-01-07 18-40-47](https://github.com/user-attachments/assets/8131ef10-8ff0-448f-ada7-f8ac1b85ebdc)
+
 Todo el diseño del robot se ha realizado en la plataforma **FreeCad**.
+![Captura desde 2025-01-07 18-40-47](https://github.com/user-attachments/assets/8131ef10-8ff0-448f-ada7-f8ac1b85ebdc)
+
 
 Para empezar, nos inspiramos en una mezcla de diferentes tanques reales y bocetos, ya que buscábamos algo realista pero no excesivamente complejo. Los tanques reales poseen muchísimos detalles que podrían complicar nuestro trabajo.
 
